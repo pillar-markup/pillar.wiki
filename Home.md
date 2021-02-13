@@ -1,22 +1,7 @@
 Pillar and MicroDown
 
 
-
-
- ==========================================================
- 
- - Check PIllar build
--  we are not testing on P9 (could ok)
-- Latex 2017
-
-
-- PillarMicro
-   Pillar with microdown syntax
-- do we have a build?
-- Not sure it is working
-
-Modularizing the Tests
-===========================================================
+# Modularizing the Tests
 
 The tests in Pillar-Test-Core mix several concerns.
 They test that a text in some syntax is parsed and equals to some AST.
@@ -58,7 +43,7 @@ P8 PillarRichText + Microdown = MicrodownForPharo = BaselineOfMicroDev - Ok - Tr
 P9 PillarBook + Microdown = BaselineOfPillarMicro
 P9 PillarBasicDocumentModel (with rich text renderer) + Microdown = MicrodownForPharo = BaselineOfMicrodown
 
-Queue:
+### Current Task Queue:
 - PillarApp + Microdown
 - Pillar-Microdown has only a test?
 - Pillar-PillarTextRichTextExporter
@@ -67,8 +52,7 @@ Queue:
 - Clean old baseline
 remove baselineOfPear
 
-Discussion on dependencies
-===========================================================
+# Discussion on dependencies
 
 ## Layer 2
 
@@ -108,15 +92,12 @@ Pillar Full Model
    - columns, citations, footnote, slide, tocs
 App et packaging
 
-
 ## Layer 0
-
-[DONE] PillarDocumentModel (basic elements + basic visitor)
+DONE] PillarDocumentModel (basic elements + basic visitor)
     repo: Pillar
     Pillar-Core
     PillarRichTextRenderer  "for now I thought it was PillarCore but this is not the case"
      + tests
-
 
 
 BOOK STATUS
@@ -179,9 +160,7 @@ Newly migrated to latest sba + dependencies and green bar
       - ObjVlisp https://travis-ci.org/github/SquareBracketAssociates/Booklet-AReflectiveKernel
       https://travis-ci.org/github/SquareBracketAssociates/Booklet-AReflectiveKernel
 
-
 - Broken 
-
 
 
 - Spec2 https://github.com/SquareBracketAssociates/BuildingApplicationWithSpec2
