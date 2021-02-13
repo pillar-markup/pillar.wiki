@@ -58,6 +58,7 @@ They test that a text in some syntax is parsed and equals to some AST.
 They test that a tree can be exported to some syntax and equals to the original syntax.
 They test that a tree can be exported to plain text and equals to the original plain text.
 
+```
 testParseOnlyAnnotation
 	| wiki text tree |
 	wiki := '@@foo'.
@@ -70,6 +71,7 @@ testParseOnlyAnnotation
 	self assertWiki: wiki equalsTree: tree.
 	self assertTree: tree equalsWiki: wiki.
 	self assertTree: tree equalsText: text
+```
 
 All these tests should be cut in many tests, each with a separate assertion.
 And each of these assertions should come with only the setup they need.
