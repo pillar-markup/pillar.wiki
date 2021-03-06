@@ -3,10 +3,10 @@ Pillar and MicroDown
 
 # Modularizing the Tests
 
-The tests in Pillar-Test-Core mix several concerns.
-They test that a text in some syntax is parsed and equals to some AST.
-They test that a tree can be exported to some syntax and equals to the original syntax.
-They test that a tree can be exported to plain text and equals to the original plain text.
+The tests in Pillar-Test-Core mix several concerns:
+- They test that a text in some syntax is parsed and equals to some AST.
+- They test that a tree can be exported to some syntax and equals to the original syntax.
+- They test that a tree can be exported to plain text and equals to the original plain text.
 
 ```
 testParseOnlyAnnotation
