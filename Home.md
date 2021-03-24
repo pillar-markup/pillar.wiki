@@ -1,41 +1,6 @@
 Pillar and MicroDown
 
 
-# Modularizing the Tests
-
-The tests in Pillar-Test-Core mix several concerns:
-- They test that a text in some syntax is parsed and equals to some AST.
-- They test that a tree can be exported to some syntax and equals to the original syntax.
-- They test that a tree can be exported to plain text and equals to the original plain text.
-
-```
-testParseOnlyAnnotation
-	| wiki text tree |
-	wiki := '@@foo'.
-	text := ''.
-	tree := PRDocument new
-		add: (PRAnnotatedParagraph new
-			annotation: 'foo';
-			yourself);
-		yourself.
-	self assertWiki: wiki equalsTree: tree.
-	self assertTree: tree equalsWiki: wiki.
-	self assertTree: tree equalsText: text
-```
-
-All these tests should be cut in many tests, each with a separate assertion.
-And each of these assertions should come with only the setup they need.
-
-Nearly there.
-What is left to do: 
-
-```
-PRFormatTest>> setUp
-
-	super setUp.
-	markup := PRPillarGrammar markups at: self actualClass
-```
-
 
 
 BACKLOG
@@ -62,6 +27,9 @@ P9 PillarBasicDocumentModel (with rich text renderer) + Microdown = MicrodownFor
 - Pillar-ExporterMicrodown has strange dependencies
 - Clean old baseline
 remove baselineOfPear
+
+### Done
+- Modularizing Pillar-Tests-Core 
 
 # Discussion on dependencies
 
