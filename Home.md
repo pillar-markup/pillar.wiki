@@ -26,6 +26,17 @@ testParseOnlyAnnotation
 All these tests should be cut in many tests, each with a separate assertion.
 And each of these assertions should come with only the setup they need.
 
+Nearly there.
+What is left to do: 
+
+```
+PRFormatTest>> setUp
+
+	super setUp.
+	markup := PRPillarGrammar markups at: self actualClass
+```
+
+
 
 BACKLOG
 ===========================================================
@@ -93,7 +104,7 @@ Pillar Full Model
 App et packaging
 
 ## Layer 0
-DONE] PillarDocumentModel (basic elements + basic visitor)
+[DONE] PillarDocumentModel (basic elements + basic visitor)
     repo: Pillar
     Pillar-Core
     PillarRichTextRenderer  "for now I thought it was PillarCore but this is not the case"
